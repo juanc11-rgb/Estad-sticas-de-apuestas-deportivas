@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estadísticas para apostar</title>
+
+  <!-- 🔗 Meta etiquetas para vista previa en Telegram, WhatsApp, etc. -->
+  <meta property="og:title" content="Estadísticas para apostar" />
+  <meta property="og:description" content="Atento a estas estadísticas para que ganes en tus apuestas." />
+  <meta property="og:image" content="https://cdn.pixabay.com/photo/2016/11/21/15/47/betting-1846408_1280.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tu-dominio-o-hosting.com" />
+
+  <!-- 👇 Estilos simples y adaptables -->
+  <style>
+    body {
+      background-color: #0f172a;
+      color: #f1f5f9;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0;
+      padding: 1rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.3rem;
+      color: #38bdf8;
+    }
+    p {
+      color: #94a3b8;
+      margin-top: 0;
+    }
+    #widget-container {
+      width: 100%;
+      max-width: 900px;
+      min-height: 500px;
+      background: #1e293b;
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Estadísticas para apostar</h1>
+    <p>Atento a estas estadísticas para que ganes en tus apuestas</p>
+  </header>
+
+  <!-- 📊 Contenedor del widget -->
+  <div id="DOM_element_id_in_your_website_1761255055856"></div>
+
+  <!-- ⚙️ Script de Broadage -->
+  <script>
+    (function(b, s, p, o, r, t) {
+      b["broadage"] = b["broadage"] || [];
+      if (!b["broadage"].length) {
+        r = document.createElement(s);
+        t = document.getElementsByTagName(s)[0];
+        r.async = true;
+        r.src = p;
+        t.parentNode.insertBefore(r, t);
+      }
+      b["broadage"].push({ "bundleId": o.bundleId, "widgets": o.widgets, "accountId": o.accountId });
+    })(window, "script", "//cdn-saas.broadage.com/widgets/loader/loader.js", {
+      "bundleId": ["soccer-hs"],
+      "accountId": "2bd6656f-604f-43d8-b460-8f49bb2211be",
+      "widgets": {
+        "soccerH2hStats": [{
+          "element": "DOM_element_id_in_your_website_1761255055856",
+          "matchId": 1881348
+        }]
+      }
+    });
+  </script>
+</body>
+</html>
